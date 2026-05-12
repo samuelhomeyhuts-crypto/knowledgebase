@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation Guides | Homeyhuts</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/knowledgebase/images/logo.png">
+
+</head>
+
+<body>
+
+  <!-- 🔷 NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <a href="/knowledgebase/index.html">
+        <img src="/knowledgebase/images/logo.png" alt="Homeyhuts Logo">
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+  </div>
+
+  <!-- 🔷 RESERVATION LAYOUT -->
+  <div class="res-layout">
+
+    <!-- ============================================================
+         LEFT SIDEBAR
+    ============================================================ -->
+    <div class="res-sidebar">
+
+      <div class="res-sidebar-header">
+        <h2>Reservation Guides</h2>
+        <div class="res-search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="#9ca3af" viewBox="0 0 24 24">
+            <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/>
+          </svg>
+          <input type="text" id="sidebarSearch" placeholder="Search articles..." oninput="filterNav()">
+        </div>
+      </div>
+
+      <!-- Guide -->
+      <div class="res-category">
+        <div class="res-category-label">Setup</div>
+        <div class="res-nav-item" onclick="showArticle('chansetup')" data-label="Channel Manager Setup">
+          <span class="nav-icon">⚙️</span> Channel Manager Setup
+        </div>
+        <div class="res-nav-item" onclick="showArticle('instantbook')" data-label="Instant Book vs Request to Book">
+          <span class="nav-icon">⚡</span> Instant Book vs Request to Book
+        </div>
+        <div class="res-nav-item" onclick="showArticle('minimumstay')" data-label="Minimum Stay Rules">
+          <span class="nav-icon">📅</span> Minimum Stay Rules
+        </div>
+      </div>
+
+      <!-- Calendar -->
+      <div class="res-category">
+        <div class="res-category-label">Calendar</div>
+        <div class="res-nav-item" onclick="showArticle('calendarsync')" data-label="Fix Calendar Sync and Availability Issues">
+          <span class="nav-icon">🔄</span> Calendar Sync & Availability
+        </div>
+        <div class="res-nav-item" onclick="showArticle('blockeddates')" data-label="Blocked Dates and Maintenance Holds">
+          <span class="nav-icon">🚫</span> Blocked Dates & Maintenance
+        </div>
+      </div>
+
+      <!-- Operations -->
+      <div class="res-category">
+        <div class="res-category-label">Operations</div>
+        <div class="res-nav-item" onclick="showArticle('doublebooking')" data-label="Handling Double Bookings">
+          <span class="nav-icon">⚠️</span> Handling Double Bookings
+        </div>
+        <div class="res-nav-item" onclick="showArticle('modifyreservation')" data-label="Modifying an Existing Reservation">
+          <span class="nav-icon">✏️</span> Modifying a Reservation
+        </div>
+        <div class="res-nav-item" onclick="showArticle('checkin')" data-label="Managing Guest Check-in Instructions">
+          <span class="nav-icon">🔑</span> Guest Check-in Instructions
+        </div>
+        <div class="res-nav-item" onclick="showArticle('guestmessages')" data-label="Guest Communication Templates">
+          <span class="nav-icon">💬</span> Guest Communication Templates
+        </div>
+      </div>
+
+      <!-- Finance -->
+      <div class="res-category">
+        <div class="res-category-label">Finance</div>
+        <div class="res-nav-item" onclick="showArticle('cancellationpolicy')" data-label="Understanding Cancellation Policies">
+          <span class="nav-icon">📋</span> Cancellation Policies
+        </div>
+        <div class="res-nav-item" onclick="showArticle('refunds')" data-label="Processing Refunds">
+          <span class="nav-icon">💸</span> Processing Refunds
+        </div>
+        <div class="res-nav-item" onclick="showArticle('payouts')" data-label="OTA Payout Timelines">
+          <span class="nav-icon">💰</span> OTA Payout Timelines
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ============================================================
+         RIGHT MAIN CONTENT
+    ============================================================ -->
+    <div class="res-main">
+
+      <!-- WELCOME STATE -->
+      <div class="article-pane active" id="pane-welcome">
+        <div class="res-welcome">
+          <div class="welcome-icon">📖</div>
+          <h3>Select an article to get started</h3>
+          <p>Choose any guide from the sidebar to read the full step-by-step instructions.</p>
+        </div>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 1 — CHANNEL MANAGER SETUP
+      ====================================================== -->
+      <div class="article-pane" id="pane-chansetup">
+        <div class="article-header">
+          <span class="article-category-tag">Setup • All Platforms</span>
+          <h1>Channel Manager Setup Guide</h1>
+          <p>Step-by-step process to setup and connect properties with the Channel Manager. Follow all three steps in sequence.</p>
+        </div>
+
+        <section>
+          <h2>Step 1: Create the Property in Channel Manager</h2>
+
+          <div class="step-block">
+            <h3>1. Navigate to Channel Manager</h3>
+            <p>Go to <strong>Admin Portal → Properties → Select Property → Channel Manager → Create Property</strong>.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>2. Multi-Room Properties</h3>
+            <p>For properties with multiple room types, create the <strong>parent property first</strong> before adding individual room types.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>3. Create Room Types</h3>
+            <p>Add each room type and tag it to the parent property. Ensure room names and occupancy match your OTA listings exactly.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Step 2: Create the Base Rate</h2>
+
+          <div class="step-block">
+            <h3>1. Create Base Rate Plan</h3>
+            <p>A Base Rate Plan must be created for <strong>every property</strong> before connecting to any OTA.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>2. Match Base Guest Count</h3>
+            <p>The base rate must match the <strong>base guest count</strong> configured for each room type.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>3. Guest Limit</h3>
+            <p>Maximum guests supported per room in the Channel Manager is <strong>16 guests</strong>.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Step 3: Connect OTAs</h2>
+
+          <div class="step-block">
+            <h3>1. Connect Platforms</h3>
+            <p>Connect the following OTAs from the Channel Manager dashboard:</p>
+            <div class="platform-badges">
+              <span class="badge airbnb">Airbnb</span>
+              <span class="badge agoda">Agoda</span>
+              <span class="badge booking">Booking.com</span>
+              <span class="badge mmt">MakeMyTrip</span>
+            </div>
+          </div>
+
+          <div class="step-block">
+            <h3>2. Map Rates Correctly</h3>
+            <p>Map rates using the <strong>base occupancy</strong> setting. Incorrect mapping will cause pricing errors across all connected OTAs.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>3. Add Booking Notifications</h3>
+            <p>Add the correct <strong>email address</strong> to receive booking notifications for each connected OTA.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>💡 Helpful Links</h2>
+          <div class="help-links">
+            <a href="#" class="help-card">☎️ Contact Homeyhuts Support</a>
+            <a href="#" class="help-card">📋 Admin Portal Login</a>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 2 — CANCELLATION POLICIES
+      ====================================================== -->
+      <div class="article-pane" id="pane-cancellationpolicy">
+        <div class="article-header">
+          <span class="article-category-tag">Finance • Policies</span>
+          <h1>Understanding Cancellation Policies</h1>
+          <p>Learn cancellation rules, refund handling, and how to manage guest policy requests across all OTAs.</p>
+        </div>
+
+        <section>
+          <h2>Policy Types by Platform</h2>
+
+          <div class="step-block">
+            <h3>Airbnb Cancellation Policies</h3>
+            <p><strong>Flexible:</strong> Full refund up to 24 hours before check-in.<br>
+            <strong>Moderate:</strong> Full refund up to 5 days before check-in.<br>
+            <strong>Strict:</strong> 50% refund up to 7 days before check-in. No refund within 7 days.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Booking.com Cancellation Policies</h3>
+            <p><strong>Free Cancellation:</strong> Guest can cancel until the defined deadline (e.g. 24h, 48h, 7 days before).<br>
+            <strong>Non-Refundable:</strong> No refund on cancellation — discounted rate offered.<br>
+            <strong>Partial Refund:</strong> First night charge kept, rest refunded.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Agoda / MMT Policies</h3>
+            <p>Both platforms support free cancellation windows configurable in the Channel Manager. Penalty structures include first night charges or percentage-based deductions set per room type.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Handling Guest Cancellation Requests</h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>1. Verify the booking platform</h4>
+              <p>Identify which OTA the booking came from — each platform has different cancellation workflows.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>2. Check the cancellation deadline</h4>
+              <p>Review the policy applied to the reservation to determine refund eligibility.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>3. Process through the correct portal</h4>
+              <p>Cancellations must be actioned through the OTA's own extranet or partner portal, not through the Channel Manager.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>4. Update availability</h4>
+              <p>After cancellation, confirm dates are re-opened in the Channel Manager calendar.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>💡 Helpful Links</h2>
+          <div class="help-links">
+            <a href="https://www.airbnb.com/help/article/2862" target="_blank" class="help-card">🏠 Airbnb Cancellation Policy</a>
+            <a href="https://partner.booking.com/en-us/help/rates-availability/cancellation-policies" target="_blank" class="help-card">🏨 Booking.com Policy Setup</a>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 3 — CALENDAR SYNC
+      ====================================================== -->
+      <div class="article-pane" id="pane-calendarsync">
+        <div class="article-header">
+          <span class="article-category-tag">Calendar • Troubleshooting</span>
+          <h1>Fix Calendar Sync &amp; Availability Issues</h1>
+          <p>Troubleshoot calendar syncing and booking availability conflicts across OTAs.</p>
+        </div>
+
+        <section>
+          <h2>Common Sync Issues</h2>
+
+          <div class="warning-box">
+            ⚠️ Calendar sync delays of up to 15–30 minutes are normal across most OTAs. If dates remain blocked after 30 minutes, follow the steps below.
+          </div>
+
+          <div class="step-block">
+            <h3>Dates still showing as blocked after a booking was cancelled</h3>
+            <p>Go to <strong>Channel Manager → Calendar</strong> and manually release the dates. Then trigger a force-sync from the OTA extranet.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Property showing as unavailable on one OTA but available on others</h3>
+            <p>Check the <strong>inventory count</strong> for that room type in the Channel Manager. A zero inventory will block availability on that specific OTA only.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Calendar not updating after manual block</h3>
+            <p>Log in to each OTA extranet and verify the dates are reflected. Use the "Sync Now" or "Refresh Availability" option in the Channel Manager if available.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Step-by-Step Sync Fix</h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>1. Check Channel Manager calendar</h4>
+              <p>Open Admin Portal → Channel Manager → Calendar and verify inventory and dates are correct at the source.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>2. Check each OTA extranet</h4>
+              <p>Login to Airbnb, Booking.com, Agoda and MMT extranets separately and compare availability.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>3. Force a sync push</h4>
+              <p>In the Channel Manager, open the property and trigger a manual availability push to the relevant OTA.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>4. Contact OTA support if unresolved</h4>
+              <p>If the sync does not update within 1 hour after a force push, contact the OTA's partner support team with the property ID and affected dates.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 4 — DOUBLE BOOKINGS
+      ====================================================== -->
+      <div class="article-pane" id="pane-doublebooking">
+        <div class="article-header">
+          <span class="article-category-tag">Operations • Issues</span>
+          <h1>Handling Double Bookings</h1>
+          <p>Step-by-step process for resolving and preventing double booking scenarios.</p>
+        </div>
+
+        <section>
+          <h2>When a Double Booking Occurs</h2>
+
+          <div class="warning-box">
+            ⚠️ Act immediately — the longer a double booking sits unresolved, the harder it is to arrange alternative accommodation for the guest.
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>1. Identify which booking came first</h4>
+              <p>Check both booking timestamps. The earlier booking takes priority. Do not cancel either booking without manager approval.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>2. Notify your manager</h4>
+              <p>Escalate immediately to the reservation manager before contacting any guest.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>3. Contact the guest to be relocated</h4>
+              <p>Reach out politely and apologetically. Offer an alternative property or full refund. Never blame the OTA in guest communication.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>4. Process cancellation through OTA</h4>
+              <p>Cancel the conflicting booking through the correct OTA extranet. Explain "property issue" as the reason to avoid penalty flags where possible.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>5. Block calendar immediately after</h4>
+              <p>Once resolved, verify the Channel Manager and all OTAs show updated availability.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Prevention Checklist</h2>
+
+          <div class="step-block">
+            <h3>✅ Always use the Channel Manager</h3>
+            <p>Never manually edit availability on individual OTA extranets — always manage through the Channel Manager to keep all platforms in sync.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>✅ Set a buffer time for new properties</h3>
+            <p>For newly onboarded properties, keep dates blocked for 24 hours after going live on a new OTA to let the channel manager sync stabilize.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>✅ Audit calendars weekly</h3>
+            <p>Every week, cross-check that inventory counts and blocked dates are consistent across all connected OTAs.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 5 — INSTANT BOOK vs REQUEST TO BOOK
+      ====================================================== -->
+      <div class="article-pane" id="pane-instantbook">
+        <div class="article-header">
+          <span class="article-category-tag">Setup • Settings</span>
+          <h1>Instant Book vs Request to Book</h1>
+          <p>Understand the difference between booking modes and configure the right one per platform and property type.</p>
+        </div>
+
+        <section>
+          <h2>Comparison</h2>
+
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Instant Book</th>
+                <th>Request to Book</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>How it works</strong></td>
+                <td>Guest books immediately without host approval</td>
+                <td>Guest sends a request; host has 24h to accept or decline</td>
+              </tr>
+              <tr>
+                <td><strong>Booking speed</strong></td>
+                <td>Instant confirmation</td>
+                <td>Delayed — depends on host response</td>
+              </tr>
+              <tr>
+                <td><strong>Visibility boost</strong></td>
+                <td>Yes — Airbnb promotes Instant Book listings</td>
+                <td>No visibility advantage</td>
+              </tr>
+              <tr>
+                <td><strong>Guest screening</strong></td>
+                <td>Limited — based on pre-set criteria only</td>
+                <td>Full — host can review guest profile before accepting</td>
+              </tr>
+              <tr>
+                <td><strong>Best for</strong></td>
+                <td>High-occupancy properties, hotels, standard units</td>
+                <td>Luxury villas, unique properties, owner-managed homes</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2>Platform Settings</h2>
+
+          <div class="step-block">
+            <h3>Airbnb</h3>
+            <p>Go to <strong>Listing → Policies → Booking Settings</strong>. Toggle between Instant Book and Request to Book. You can require guests to meet criteria (verified ID, no negative reviews) even with Instant Book enabled.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Booking.com</h3>
+            <p>Booking.com operates as Instant Book by default. To add conditions, go to <strong>Property → Policies</strong> and set guest requirements or pre-payment rules.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Vrbo</h3>
+            <p>In <strong>Listing → Booking Preferences</strong>, choose "Instant Booking" or "24-hour review". Vrbo recommends Instant Book for higher search placement.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 6 — CHECK-IN INSTRUCTIONS
+      ====================================================== -->
+      <div class="article-pane" id="pane-checkin">
+        <div class="article-header">
+          <span class="article-category-tag">Operations • Guest Experience</span>
+          <h1>Managing Guest Check-in Instructions</h1>
+          <p>How to send timely, accurate check-in details to guests across all OTAs.</p>
+        </div>
+
+        <section>
+          <h2>What to Include in Check-in Instructions</h2>
+
+          <div class="step-block">
+            <h3>Essential Details</h3>
+            <p>Every check-in message must include:</p>
+            <ul>
+              <li>Exact check-in time (and early check-in option if available)</li>
+              <li>Full property address with landmarks or map link</li>
+              <li>Key collection method (lockbox code, key handover, smart lock)</li>
+              <li>Parking instructions (if applicable)</li>
+              <li>Emergency contact number</li>
+            </ul>
+          </div>
+
+          <div class="step-block">
+            <h3>Optional but Recommended</h3>
+            <ul>
+              <li>House rules reminder</li>
+              <li>Wi-Fi name and password</li>
+              <li>Nearest grocery store or restaurant</li>
+              <li>Local emergency numbers</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>When to Send Instructions</h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <h4>At booking confirmation</h4>
+              <p>Send a welcome message with a brief overview and assurance that full check-in details will follow.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>48 hours before check-in</h4>
+              <p>Send the complete check-in instructions including all access details.</p>
+            </div>
+            <div class="timeline-item">
+              <h4>Day of check-in (morning)</h4>
+              <p>Send a brief reminder with the property address and check-in time. Confirm any late/early check-in arrangements.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Platform-Specific Notes</h2>
+
+          <div class="two-col">
+            <div class="step-block">
+              <h3>Airbnb</h3>
+              <p>Use the <strong>Scheduled Messages</strong> feature under Host Tools to automate check-in instructions.</p>
+            </div>
+            <div class="step-block">
+              <h3>Booking.com</h3>
+              <p>Use <strong>Messaging → Templates</strong> in the Extranet to set automatic pre-arrival messages.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 7 — MODIFYING A RESERVATION
+      ====================================================== -->
+      <div class="article-pane" id="pane-modifyreservation">
+        <div class="article-header">
+          <span class="article-category-tag">Operations • Guide</span>
+          <h1>Modifying an Existing Reservation</h1>
+          <p>Process for date changes, guest count updates, and handling special requests on active reservations.</p>
+        </div>
+
+        <section>
+          <h2>Types of Modifications</h2>
+
+          <div class="two-col">
+            <div class="step-block">
+              <h3>📅 Date Changes</h3>
+              <p>Extension or shortening of stay dates. Always check availability before confirming.</p>
+            </div>
+            <div class="step-block">
+              <h3>👥 Guest Count Update</h3>
+              <p>Adding extra guests may trigger additional charges depending on the rate plan.</p>
+            </div>
+            <div class="step-block">
+              <h3>🏠 Room Change</h3>
+              <p>Moving a guest to a different room type — process as a new booking and cancel the original where required.</p>
+            </div>
+            <div class="step-block">
+              <h3>📝 Special Requests</h3>
+              <p>Late check-out, early check-in, extra beds — coordinate directly with property operations team.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>How to Modify — By Platform</h2>
+
+          <div class="step-block">
+            <h3>Airbnb</h3>
+            <p>Go to <strong>Reservations → Select booking → Change or Cancel → Send change request</strong>. The guest must accept the change before it takes effect.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Booking.com</h3>
+            <p>In Extranet, go to <strong>Reservations → Select booking → Modify reservation</strong>. Changes are applied immediately if within the change policy window.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Agoda / MMT</h3>
+            <p>Modifications on Agoda and MMT typically require contacting the platform's partner support team directly with the reservation ID and requested change.</p>
+          </div>
+        </section>
+
+        <div class="info-box">
+          ℹ️ Always update the Channel Manager calendar after any date modification to prevent availability conflicts.
+        </div>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 8 — PROCESSING REFUNDS
+      ====================================================== -->
+      <div class="article-pane" id="pane-refunds">
+        <div class="article-header">
+          <span class="article-category-tag">Finance • Refunds</span>
+          <h1>Processing Refunds</h1>
+          <p>How to initiate and track refunds across Airbnb, Booking.com, and other platforms.</p>
+        </div>
+
+        <section>
+          <h2>Refund Process by Platform</h2>
+
+          <div class="step-block">
+            <h3>Airbnb Refunds</h3>
+            <p><strong>Within cancellation policy:</strong> Airbnb processes the refund automatically.<br>
+            <strong>Outside policy (goodwill):</strong> Go to <strong>Resolution Center → Send Money</strong> to issue a manual refund to the guest.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Booking.com Refunds</h3>
+            <p>Go to <strong>Reservations → Select booking → Mark as No-Show or Process Virtual Card</strong>. For free cancellation bookings, the refund is handled automatically by Booking.com.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Agoda Refunds</h3>
+            <p>Submit a refund request through the <strong>YCS Partner Portal → Reservations → Request Refund</strong>. Agoda processes refunds within 5–10 business days.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>MakeMyTrip Refunds</h3>
+            <p>Refunds are initiated by MMT on their end. Contact Go-MMT partner support with the booking ID and reason. Resolution typically takes 3–7 business days.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Refund Tracking</h2>
+
+          <div class="info-box">
+            ℹ️ Always log refund requests in the internal reservation tracker with the booking ID, platform, amount, and date initiated. Follow up if not resolved within the platform's stated timeline.
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 9 — BLOCKED DATES
+      ====================================================== -->
+      <div class="article-pane" id="pane-blockeddates">
+        <div class="article-header">
+          <span class="article-category-tag">Calendar • Operations</span>
+          <h1>Blocked Dates &amp; Maintenance Holds</h1>
+          <p>How to block dates for maintenance, personal use, or owner stays across all connected platforms.</p>
+        </div>
+
+        <section>
+          <h2>When to Block Dates</h2>
+
+          <div class="two-col">
+            <div class="step-block">
+              <h3>🔧 Maintenance</h3>
+              <p>Deep cleaning, repairs, renovations, or inspections that prevent guest occupancy.</p>
+            </div>
+            <div class="step-block">
+              <h3>🏠 Owner Stay</h3>
+              <p>Property owner's personal use of the property.</p>
+            </div>
+            <div class="step-block">
+              <h3>📋 Pre-opening Buffer</h3>
+              <p>New listings — block dates for 24–48 hours after going live to allow Channel Manager sync to stabilize.</p>
+            </div>
+            <div class="step-block">
+              <h3>⚠️ Emergency Hold</h3>
+              <p>Unforeseen issues (flooding, power outage) requiring immediate property hold.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>How to Block — Channel Manager (Recommended)</h2>
+
+          <div class="step-block">
+            <h3>1. Block in Channel Manager first</h3>
+            <p>Go to <strong>Admin Portal → Channel Manager → Calendar → Select Dates → Block</strong>. This automatically pushes the block to all connected OTAs.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>2. Verify on each OTA</h3>
+            <p>After blocking, log in to each OTA extranet and confirm the dates are showing as unavailable within 30 minutes.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>3. Add a note</h3>
+            <p>Add an internal note to the block (maintenance reason, owner stay, etc.) for future reference in the Channel Manager.</p>
+          </div>
+        </section>
+
+        <div class="warning-box">
+          ⚠️ Never block dates directly in individual OTA extranets alone — always block via Channel Manager first to keep all platforms in sync.
+        </div>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 10 — GUEST COMMUNICATION TEMPLATES
+      ====================================================== -->
+      <div class="article-pane" id="pane-guestmessages">
+        <div class="article-header">
+          <span class="article-category-tag">Operations • Communication</span>
+          <h1>Guest Communication Templates</h1>
+          <p>Ready-to-use message templates for booking confirmations, pre-arrival reminders, and follow-ups.</p>
+        </div>
+
+        <section>
+          <h2>Templates</h2>
+
+          <div class="template-card">
+            <h4>📩 Booking Confirmation</h4>
+            <p>Hi [Guest Name], thank you for booking [Property Name]! We're excited to host you from [Check-in Date] to [Check-out Date]. Check-in is at [Time]. We'll send your full arrival details 48 hours before your stay. Please don't hesitate to reach out with any questions.</p>
+          </div>
+
+          <div class="template-card">
+            <h4>🔑 Pre-arrival (48 hours before)</h4>
+            <p>Hi [Guest Name], your check-in is in 2 days! Here are your arrival details: Address: [Full Address]. Check-in time: [Time]. Access: [Lockbox/Key instructions]. Wi-Fi: [Network] / Password: [Password]. Our contact: [Number]. We look forward to welcoming you!</p>
+          </div>
+
+          <div class="template-card">
+            <h4>☀️ Day-of Check-in Reminder</h4>
+            <p>Hi [Guest Name], welcome day is here! Your check-in is today at [Time]. Property address: [Address]. If you need anything or are running late, please reach us at [Number]. Enjoy your stay!</p>
+          </div>
+
+          <div class="template-card">
+            <h4>⭐ Post-checkout Follow-up</h4>
+            <p>Hi [Guest Name], thank you for staying at [Property Name]! We hope you had a wonderful experience. We'd love it if you could leave us a review — it takes just a minute and means a lot to our team. Hope to host you again soon!</p>
+          </div>
+
+          <div class="template-card">
+            <h4>⚠️ Cancellation Acknowledgement</h4>
+            <p>Hi [Guest Name], we've received your cancellation request for [Property Name] on [Dates]. As per our cancellation policy, [refund details]. If you have any questions, please don't hesitate to reach out. We hope to welcome you another time.</p>
+          </div>
+        </section>
+
+        <div class="info-box">
+          ℹ️ Customize templates with the property name, check-in details, and contact number before sending. Avoid copy-pasting without editing.
+        </div>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 11 — MINIMUM STAY RULES
+      ====================================================== -->
+      <div class="article-pane" id="pane-minimumstay">
+        <div class="article-header">
+          <span class="article-category-tag">Setup • Settings</span>
+          <h1>Minimum Stay Rules</h1>
+          <p>Set and manage minimum night requirements by season, day of week, or platform.</p>
+        </div>
+
+        <section>
+          <h2>Why Minimum Stay Rules Matter</h2>
+
+          <div class="info-box">
+            ℹ️ Minimum stay rules prevent unprofitable short bookings, reduce turnover costs, and help maintain consistent occupancy during peak seasons.
+          </div>
+
+          <div class="two-col">
+            <div class="step-block">
+              <h3>📅 Peak Season</h3>
+              <p>Set 3–7 night minimums during holidays and high-demand periods to maximize revenue per booking.</p>
+            </div>
+            <div class="step-block">
+              <h3>📅 Off-Peak Season</h3>
+              <p>Reduce to 1–2 night minimums to maintain occupancy when demand is lower.</p>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Setting Minimum Stay — By Platform</h2>
+
+          <div class="step-block">
+            <h3>Airbnb</h3>
+            <p>Go to <strong>Listing → Pricing → Trip Length</strong>. Set a global minimum, then override for specific date ranges under <strong>Availability Settings</strong>.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Booking.com</h3>
+            <p>In Extranet, go to <strong>Rates & Availability → Rate Plans → Minimum Stay</strong>. Apply per rate plan or per date range using the rate calendar.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Channel Manager</h3>
+            <p>Set minimum stay rules in the Channel Manager under <strong>Rate Plans → Restrictions</strong>. These will sync to all connected OTAs automatically.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Vrbo</h3>
+            <p>In <strong>Rates → Custom Rates</strong>, create a date range and set the minimum nights field. Vrbo supports day-of-week minimum stay overrides.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================
+           ARTICLE 12 — OTA PAYOUT TIMELINES
+      ====================================================== -->
+      <div class="article-pane" id="pane-payouts">
+        <div class="article-header">
+          <span class="article-category-tag">Finance • Payouts</span>
+          <h1>OTA Payout Timelines</h1>
+          <p>When and how you get paid across Airbnb, Booking.com, Agoda, and other platforms.</p>
+        </div>
+
+        <section>
+          <h2>Payout Schedule by Platform</h2>
+
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Platform</th>
+                <th>When Paid</th>
+                <th>Method</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Airbnb</strong></td>
+                <td>24 hours after guest check-in</td>
+                <td>Bank transfer / PayPal</td>
+                <td>1–3 business days processing after release</td>
+              </tr>
+              <tr>
+                <td><strong>Booking.com</strong></td>
+                <td>15th of the following month</td>
+                <td>Virtual Credit Card (VCC) or direct debit</td>
+                <td>VCC charged at check-in for pre-paid bookings</td>
+              </tr>
+              <tr>
+                <td><strong>Agoda</strong></td>
+                <td>15th of month following check-out</td>
+                <td>Bank transfer</td>
+                <td>Minimum payout threshold may apply</td>
+              </tr>
+              <tr>
+                <td><strong>MakeMyTrip</strong></td>
+                <td>Within 7 days of check-out</td>
+                <td>NEFT / Bank transfer</td>
+                <td>GSTIN required for full payout processing</td>
+              </tr>
+              <tr>
+                <td><strong>Vrbo</strong></td>
+                <td>1 day after check-in</td>
+                <td>ACH / Bank transfer</td>
+                <td>Can opt for advance payout at time of booking</td>
+              </tr>
+              <tr>
+                <td><strong>Expedia</strong></td>
+                <td>30 days after check-out</td>
+                <td>Bank transfer</td>
+                <td>Payout via Expedia Collect or Hotel Collect model</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section>
+          <h2>Payout Troubleshooting</h2>
+
+          <div class="step-block">
+            <h3>Payout not received on expected date</h3>
+            <p>First, verify bank details are correct in each OTA's payout settings. Check if the booking was cancelled or disputed — both delay payouts. Allow 3 additional business days before escalating to OTA support.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>Booking.com Virtual Credit Card issues</h3>
+            <p>Ensure the property's payment terminal is set up to process VCC charges on the correct date. Charging early or late can cause settlement issues.</p>
+          </div>
+
+          <div class="step-block">
+            <h3>GST / Tax deductions</h3>
+            <p>Payouts from Indian platforms (MMT, Agoda India) are subject to TDS. Maintain proper GSTIN and PAN records to claim deductions correctly.</p>
+          </div>
+        </section>
+      </div>
+
+    </div>
+    <!-- end res-main -->
+
+  </div>
+  <!-- end res-layout -->
+
+  <!-- 🔷 FOOTER -->
+  <footer>
+    <p>Built for the <strong>Homeyhuts</strong> team &middot; Internal use only</p>
+  </footer>
+
+  <script>
+
+    function showArticle(id) {
+      // Hide all panes
+      document.querySelectorAll('.article-pane').forEach(p => p.classList.remove('active'));
+
+      // Show selected
+      const pane = document.getElementById('pane-' + id);
+      if (pane) {
+        pane.classList.add('active');
+        // Scroll top of main content
+        document.querySelector('.res-main').scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Update nav active state
+      document.querySelectorAll('.res-nav-item').forEach(n => n.classList.remove('active'));
+      const navItems = document.querySelectorAll('.res-nav-item');
+      navItems.forEach(item => {
+        if (item.getAttribute('onclick') === `showArticle('${id}')`) {
+          item.classList.add('active');
+        }
+      });
+    }
+
+    function filterNav() {
+      const query = document.getElementById('sidebarSearch').value.toLowerCase();
+      document.querySelectorAll('.res-nav-item').forEach(item => {
+        const label = item.getAttribute('data-label') || item.innerText;
+        item.style.display = label.toLowerCase().includes(query) ? 'flex' : 'none';
+      });
+    }
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vrbo SOP | Homeyhuts</title>
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/knowledgebase/images/logo.png">
+</head>
+
+<body>
+
+  <!-- 🔷 NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <a href="/knowledgebase/index.html">
+        <img src="/knowledgebase/images/logo.png" alt="Homeyhuts Logo">
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+  </div>
+
+  <!-- 🔷 MAIN LAYOUT -->
+  <div class="layout">
+
+    <!-- 🔷 SIDEBAR -->
+    <div class="sidebar">
+
+      <button onclick="window.location.href='../onboarding.html'" class="back-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" viewBox="0 0 24 24">
+          <path d="M14.7 6.3a1 1 0 010 1.4L10.41 12l4.3 4.3a1 1 0 01-1.42 1.4l-5-5a1 1 0 010-1.4l5-5a1 1 0 011.41 0z"/>
+        </svg>
+        Back
+      </button>
+
+      <h3>Vrbo SOP</h3>
+
+      <ul>
+        <li onclick="scrollToSection('requirements')">Requirements</li>
+        <li onclick="scrollToSection('video')">Video Guide</li>
+        <li onclick="scrollToSection('steps')">Steps</li>
+        <li onclick="scrollToSection('helpful')">Helpful Links</li>
+      </ul>
+
+    </div>
+
+    <!-- 🔷 MAIN CONTENT -->
+    <div class="main-content">
+
+      <!-- 🔷 BREADCRUMB -->
+      <div class="breadcrumb">
+        <a href="/knowledgebase/index.html">Home</a>
+        <span class="sep">›</span>
+        <a href="/knowledgebase/onboarding.html">Onboarding</a>
+        <span class="sep">›</span>
+        <span class="current">Vrbo</span>
+      </div>
+
+      <!-- 🔷 REQUIREMENTS -->
+      <section id="requirements">
+
+        <h2>📋 Requirements</h2>
+        <p>Before creating a Vrbo property listing, ensure all vacation rental details, pricing, and property policies are prepared.</p>
+
+        <h3>🏡 Property Information</h3>
+        <ul>
+          <li>Property name</li>
+          <li>Complete property address</li>
+          <li>Property type and category</li>
+          <li>Guest capacity details</li>
+          <li>Bedroom and bathroom count</li>
+        </ul>
+
+        <h3>📸 Photos & Media</h3>
+        <ul>
+          <li>Minimum 10 high-quality property images</li>
+          <li>Living room and bedroom photos required</li>
+          <li>Bathroom and exterior images mandatory</li>
+          <li>Landscape orientation preferred</li>
+        </ul>
+
+        <h3>💰 Pricing & Availability</h3>
+        <ul>
+          <li>Nightly pricing details</li>
+          <li>Weekend and seasonal pricing</li>
+          <li>Cleaning fee details</li>
+          <li>Availability calendar setup</li>
+          <li>Cancellation policy details</li>
+        </ul>
+
+        <h3>📞 Contact & Legal Information</h3>
+        <ul>
+          <li>Property contact number</li>
+          <li>Email address</li>
+          <li>Government ID verification</li>
+          <li>Bank account details for payouts</li>
+          <li>Emergency contact details</li>
+        </ul>
+
+      </section>
+
+      <!-- 🔷 VIDEO -->
+      <section id="video">
+
+        <h2>🎥 Video Walkthrough</h2>
+        <p class="video-subtitle">Watch the complete Vrbo listing creation process step-by-step.</p>
+
+        <div class="slider-wrapper">
+
+          <button class="slide-btn prev" onclick="slideVideos(-1)">&#10094;</button>
+
+          <div class="video-slider" id="videoSlider">
+
+            <div class="video-card">
+              <h3>Part 1 — Account Setup</h3>
+              <iframe src="https://www.youtube.com/embed/Je8vzaKWgaQ" title="Part 1" allowfullscreen></iframe>
+              <p>Learn how to login and start the Vrbo owner onboarding process.</p>
+            </div>
+
+            <div class="video-card">
+              <h3>Part 2 — Property Details</h3>
+              <iframe src="https://www.youtube.com/embed/3Q8Ett2DIjg" title="Part 2" allowfullscreen></iframe>
+              <p>Learn how to add location, amenities, photos, and pricing.</p>
+            </div>
+
+            <div class="video-card">
+              <h3>Part 3 — Publish Listing</h3>
+              <iframe src="https://www.youtube.com/embed/1oYy8vcZUks" title="Part 3" allowfullscreen></iframe>
+              <p>Final review process and publishing the Vrbo listing.</p>
+            </div>
+
+          </div>
+
+          <button class="slide-btn next" onclick="slideVideos(1)">&#10095;</button>
+
+        </div>
+
+        <div class="slide-dots">
+          <div class="dot active" onclick="goToSlide(0)"></div>
+          <div class="dot" onclick="goToSlide(1)"></div>
+          <div class="dot" onclick="goToSlide(2)"></div>
+        </div>
+
+      </section>
+
+      <!-- 🔷 STEPS -->
+      <section id="steps">
+
+        <h2>🪜 Step-by-Step Process</h2>
+
+        <div class="step-block">
+          <h3>1. Create or Login to Vrbo Account</h3>
+          <p>Visit <a href="https://www.vrbo.com/list" target="_blank">vrbo.com/list</a> and sign in or create a new owner account.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>2. Start a New Listing</h3>
+          <p>Click "List your property" and choose the vacation rental type (house, cabin, condo, etc.).</p>
+        </div>
+
+        <div class="step-block">
+          <h3>3. Add Property Location</h3>
+          <p>Enter the full property address and confirm the map pin placement is accurate.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>4. Describe Your Property</h3>
+          <p>Add a compelling title, headline, and detailed description highlighting unique features and nearby attractions.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>5. Set Guest Capacity & Rooms</h3>
+          <p>Enter total guest capacity, number of bedrooms, beds, and bathrooms.</p>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="guide-image">
+          <img src="/knowledgebase/images/vrbo1.png" alt="Vrbo Step Screenshot">
+        </div>
+
+        <div class="step-block">
+          <h3>6. Upload Photos</h3>
+          <p>Upload a minimum of 10 high-quality photos. Include living areas, all bedrooms, bathrooms, kitchen, and outdoor spaces.</p>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="guide-image">
+          <img src="/knowledgebase/images/vrbo2.png" alt="Vrbo Step Screenshot">
+        </div>
+
+        <div class="step-block">
+          <h3>7. Select Amenities</h3>
+          <p>Check all available amenities — pool, hot tub, Wi-Fi, kitchen appliances, parking, washer/dryer, etc.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>8. Set Rates & Fees</h3>
+          <p>Configure nightly rate, weekend pricing, cleaning fee, security deposit, and minimum stay requirements.</p>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="guide-image">
+          <img src="/knowledgebase/images/vrbo3.png" alt="Vrbo Step Screenshot">
+        </div>
+
+        <div class="step-block">
+          <h3>9. Open Availability Calendar</h3>
+          <p>Set available dates and block any dates for personal use or maintenance holds.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>10. Publish the Listing</h3>
+          <p>Review all details carefully and click <strong>"Publish Listing"</strong> to make the Vrbo property live.</p>
+        </div>
+
+      </section>
+
+      <!-- 🔷 HELPFUL LINKS -->
+      <section id="helpful">
+
+        <h2>💡 Helpful Vrbo Resources</h2>
+
+        <div class="help-links">
+          <a href="https://www.vrbo.com/list" target="_blank" class="help-card">🏡 Start Listing on Vrbo</a>
+          <a href="https://help.vrbo.com/" target="_blank" class="help-card">📋 Vrbo Help Center</a>
+          <a href="https://help.vrbo.com/articles/How-do-I-list-my-property" target="_blank" class="help-card">🧾 How to List Property on Vrbo</a>
+          <a href="https://help.vrbo.com/articles/What-photos-should-I-upload" target="_blank" class="help-card">📸 Vrbo Photo Guidelines</a>
+          <a href="https://help.vrbo.com/articles/How-do-I-set-rates-and-fees" target="_blank" class="help-card">💰 Pricing & Fees Setup</a>
+          <a href="https://www.vrbo.com" target="_blank" class="help-card">🌐 Vrbo Official Website</a>
+        </div>
+
+      </section>
+
+    </div>
+  </div>
+
+  <!-- 🔷 FOOTER -->
+  <footer>
+    <p>Built for the <strong>Homeyhuts</strong> team &middot; Internal use only</p>
+  </footer>
+
+  <script>
+
+    let currentSlide = 0;
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function slideVideos(direction) {
+      const cards = document.querySelectorAll('.video-card');
+      currentSlide = (currentSlide + direction + cards.length) % cards.length;
+      document.getElementById('videoSlider').style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+      document.querySelectorAll('.dot').forEach((d, i) =>
+        d.classList.toggle('active', i === currentSlide));
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      document.getElementById('videoSlider').style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+      document.querySelectorAll('.dot').forEach((d, i) =>
+        d.classList.toggle('active', i === currentSlide));
+    }
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homeyhuts Team Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/knowledgebase/images/logo.png">
+</head>
+
+<body>
+
+  <!-- 🔷 NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <a href="index.html">
+        <img src="/knowledgebase/images/logo.png" alt="Homeyhuts Logo">
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+  </div>
+
+  <!-- 🔷 HERO SECTION -->
+  <div class="hero-section">
+
+    <h1>Hi Homeyhuts Team, how can we help?</h1>
+
+    <!-- 🔷 SEARCH -->
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Search guides, SOPs, platforms..."
+        id="searchInput"
+        onkeydown="if(event.key==='Enter') searchFunction()"
+      >
+      <button onclick="searchFunction()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24">
+          <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- 🔷 TABS -->
+    <div class="tabs">
+      <div class="tab active" onclick="switchTab(event)">All</div>
+      <div class="tab" onclick="window.location.href='onboarding.html'">Onboarding</div>
+      <div class="tab" onclick="window.location.href='reservation.html'">Reservation</div>
+      <div class="tab" onclick="window.location.href='policies.html'">Policies</div>
+    </div>
+
+  </div>
+
+  <!-- 🔷 PLATFORM CAROUSEL SECTION -->
+  <div class="platform-section">
+
+    <h2>Platform Listing Guides</h2>
+    <p class="section-sub">Click any platform to view its onboarding guide</p>
+
+    <div class="carousel-outer">
+
+      <!-- Left Arrow -->
+      <button class="carousel-arrow" id="prevBtn" onclick="slide(-1)" aria-label="Previous">&#10094;</button>
+
+      <!-- Track -->
+      <div class="carousel-track-wrapper" id="trackWrapper">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- HOMEYHUTS -->
+          <a href="/knowledgebase/onboarding/homeyhuts.html" class="platform-card homeyhuts">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/homeyhutslogo.png" alt="Homeyhuts Logo">
+            </div>
+            <div class="platform-content">
+              <h3>Homeyhuts</h3>
+              <p>Create and manage property listings on all OTA's.</p>
+            </div>
+          </a>
+
+          <!-- AIRBNB -->
+          <a href="/knowledgebase/onboarding/airbnb.html" class="platform-card airbnb">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/airbnblogo.png" alt="Airbnb Logo">
+            </div>
+            <div class="platform-content">
+              <h3>Airbnb</h3>
+              <p>Create and manage Airbnb property listings.</p>
+            </div>
+          </a>
+
+          <!-- BOOKING.COM -->
+          <a href="/knowledgebase/onboarding/bdc.html" class="platform-card booking">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/bookingcomlogo.png.png" alt="Booking.com Logo">
+            </div>
+            <div class="platform-content">
+              <h3>Booking.com</h3>
+              <p>Learn Booking.com hotel onboarding process.</p>
+            </div>
+          </a>
+
+          <!-- AGODA -->
+          <a href="/knowledgebase/onboarding/agoda.html" class="platform-card agoda">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/Agodalogo.png" alt="Agoda Logo">
+            </div>
+            <div class="platform-content">
+              <h3>Agoda</h3>
+              <p>Setup listings and pricing for Agoda.</p>
+            </div>
+          </a>
+
+          <!-- MAKEMYTRIP -->
+          <a href="/knowledgebase/onboarding/makemytrip.html" class="platform-card mmt">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/makemytriplogo.png" alt="MakeMyTrip Logo">
+            </div>
+            <div class="platform-content">
+              <h3>MakeMyTrip</h3>
+              <p>Complete hotel onboarding for MMT & Goibibo.</p>
+            </div>
+          </a>
+
+          <!-- VRBO -->
+          <a href="/knowledgebase/onboarding/vrbo.html" class="platform-card vrbo">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/vrbologo.png" alt="Vrbo Logo">
+            </div>
+            <div class="platform-content">
+              <h3>Vrbo</h3>
+              <p>Create vacation rental listings on Vrbo.</p>
+            </div>
+          </a>
+
+          <!-- EXPEDIA -->
+          <a href="/knowledgebase/onboarding/expedia.html" class="platform-card expedia">
+            <div class="logo-area">
+              <img src="/knowledgebase/images/expedialogo.png" alt="Expedia Logo">
+            </div>
+            <div class="platform-content">
+              <h3>Expedia</h3>
+              <p>Manage Expedia property onboarding and setup.</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Right Arrow -->
+      <button class="carousel-arrow" id="nextBtn" onclick="slide(1)" aria-label="Next">&#10095;</button>
+
+    </div>
+
+    <!-- Dots -->
+    <div class="carousel-dots" id="carouselDots"></div>
+
+  </div>
+
+  <!-- 🔷 FOOTER -->
+  <footer>
+    <p>Built for the <strong>Homeyhuts</strong> team &middot; Internal use only</p>
+  </footer>
+
+  <script>
+
+    /* ============================================
+       TAB SWITCH
+    ============================================ */
+    function switchTab(e) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      e.target.classList.add('active');
+    }
+
+    /* ============================================
+       SEARCH — filters cards by text
+    ============================================ */
+    function searchFunction() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      document.querySelectorAll('.platform-card').forEach(card => {
+        card.style.display = card.innerText.toLowerCase().includes(input) ? 'flex' : 'none';
+      });
+    }
+
+    /* ============================================
+       CAROUSEL
+    ============================================ */
+
+    const track       = document.getElementById('carouselTrack');
+    const wrapper     = document.getElementById('trackWrapper');
+    const prevBtn     = document.getElementById('prevBtn');
+    const nextBtn     = document.getElementById('nextBtn');
+    const dotsEl      = document.getElementById('carouselDots');
+
+    const GAP         = 20;   // must match CSS gap
+    let currentIndex  = 0;
+    let cardWidth     = 0;
+    let visibleCount  = 0;
+    let totalCards    = 0;
+    let maxIndex      = 0;
+
+    function calcDimensions() {
+      const cards = track.querySelectorAll('.platform-card');
+      totalCards  = cards.length;
+      if (!totalCards) return;
+      cardWidth    = cards[0].getBoundingClientRect().width;
+      visibleCount = Math.round(wrapper.getBoundingClientRect().width / (cardWidth + GAP));
+      maxIndex     = Math.max(0, totalCards - visibleCount);
+      currentIndex = Math.min(currentIndex, maxIndex);
+      buildDots();
+      updateCarousel(false);
+    }
+
+    function buildDots() {
+      dotsEl.innerHTML = '';
+      const dotCount = maxIndex + 1;
+      for (let i = 0; i <= maxIndex; i++) {
+        const dot = document.createElement('button');
+        dot.className = 'carousel-dot' + (i === currentIndex ? ' active' : '');
+        dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+        dot.addEventListener('click', () => { currentIndex = i; updateCarousel(); });
+        dotsEl.appendChild(dot);
+      }
+    }
+
+    function updateCarousel(animate = true) {
+      const offset = currentIndex * (cardWidth + GAP);
+      track.style.transition = animate
+        ? 'transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94)'
+        : 'none';
+      track.style.transform = `translateX(-${offset}px)`;
+
+      prevBtn.disabled = currentIndex <= 0;
+      nextBtn.disabled = currentIndex >= maxIndex;
+
+      dotsEl.querySelectorAll('.carousel-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === currentIndex);
+      });
+    }
+
+    function slide(dir) {
+      currentIndex = Math.max(0, Math.min(maxIndex, currentIndex + dir));
+      updateCarousel();
+    }
+
+    /* ---- Drag / swipe support ---- */
+    let dragStartX = 0;
+    let isDragging = false;
+    let dragMoved  = false;
+
+    wrapper.addEventListener('mousedown', e => {
+      dragStartX = e.clientX;
+      isDragging = true;
+      dragMoved  = false;
+      wrapper.classList.add('dragging');
+    });
+
+    window.addEventListener('mousemove', e => {
+      if (!isDragging) return;
+      if (Math.abs(e.clientX - dragStartX) > 5) dragMoved = true;
+    });
+
+    window.addEventListener('mouseup', e => {
+      if (!isDragging) return;
+      isDragging = false;
+      wrapper.classList.remove('dragging');
+      const delta = e.clientX - dragStartX;
+      if (Math.abs(delta) > 60) slide(delta < 0 ? 1 : -1);
+    });
+
+    // Touch
+    wrapper.addEventListener('touchstart', e => {
+      dragStartX = e.touches[0].clientX;
+      dragMoved  = false;
+    }, { passive: true });
+
+    wrapper.addEventListener('touchmove', e => {
+      if (Math.abs(e.touches[0].clientX - dragStartX) > 5) dragMoved = true;
+    }, { passive: true });
+
+    wrapper.addEventListener('touchend', e => {
+      const delta = e.changedTouches[0].clientX - dragStartX;
+      if (Math.abs(delta) > 50) slide(delta < 0 ? 1 : -1);
+    });
+
+    // Prevent link clicks on drag
+    track.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', e => { if (dragMoved) e.preventDefault(); });
+    });
+
+    /* ---- Init & resize ---- */
+    window.addEventListener('resize', calcDimensions);
+    // Wait for fonts/layout to settle
+    window.addEventListener('load', calcDimensions);
+    setTimeout(calcDimensions, 100);
+
+  </script>
+
+</body>
+</html>

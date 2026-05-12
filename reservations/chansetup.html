@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Channel Manager Setup | Homeyhuts</title>
+  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/knowledgebase/images/logo.png">
+</head>
+<body>
+
+  <!-- 🔷 NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <a href="/knowledgebase/index.html">
+        <img src="/knowledgebase/images/logo.png" alt="Homeyhuts Logo">
+      </a>
+      <span>Knowledge Base</span>
+    </div>
+  </div>
+
+  <!-- 🔷 MAIN LAYOUT -->
+  <div class="layout">
+
+    <!-- 🔷 SIDEBAR -->
+    <div class="sidebar">
+
+      <button onclick="window.location.href='/knowledgebase/reservation.html'" class="back-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" viewBox="0 0 24 24">
+          <path d="M14.7 6.3a1 1 0 010 1.4L10.41 12l4.3 4.3a1 1 0 01-1.42 1.4l-5-5a1 1 0 010-1.4l5-5a1 1 0 011.41 0z"/>
+        </svg>
+        Back
+      </button>
+
+      <h3>Channel Manager</h3>
+
+      <ul>
+        <li onclick="scrollToSection('overview')">Overview</li>
+        <li onclick="scrollToSection('step1')">Step 1: Create Property</li>
+        <li onclick="scrollToSection('step2')">Step 2: Base Rate</li>
+        <li onclick="scrollToSection('step3')">Step 3: Connect OTAs</li>
+      </ul>
+
+    </div>
+
+    <!-- 🔷 MAIN CONTENT -->
+    <div class="main-content">
+
+      <!-- 🔷 BREADCRUMB -->
+      <div class="breadcrumb">
+        <a href="/knowledgebase/index.html">Home</a>
+        <span class="sep">›</span>
+        <a href="/knowledgebase/reservation.html">Reservation</a>
+        <span class="sep">›</span>
+        <span class="current">Channel Manager Setup</span>
+      </div>
+
+      <!-- 🔷 OVERVIEW -->
+      <section id="overview">
+        <h2>⚙️ Channel Manager Setup Guide</h2>
+        <p>Step-by-step process to setup and connect properties with the Channel Manager. Follow all three steps in order to ensure correct rate mapping and live availability across all OTAs.</p>
+      </section>
+
+      <!-- 🔷 STEP 1 -->
+      <section id="step1">
+        <h2>Step 1: Create the Property in Channel Manager</h2>
+
+        <div class="step-block">
+          <h3>1. Navigate to Channel Manager</h3>
+          <p>Go to <strong>Admin Portal → Properties → Select Property → Channel Manager → Create Property</strong>.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>2. Multi-Room Properties</h3>
+          <p>For properties with multiple room types, create the <strong>parent property first</strong> before adding individual room types.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>3. Create Room Types</h3>
+          <p>Add each room type and tag it to the parent property. Ensure room names and occupancy details match your OTA listings.</p>
+        </div>
+
+      </section>
+
+      <!-- 🔷 STEP 2 -->
+      <section id="step2">
+        <h2>Step 2: Create the Base Rate</h2>
+
+        <div class="step-block">
+          <h3>1. Create Base Rate Plan</h3>
+          <p>A Base Rate Plan must be created for <strong>every property</strong> before connecting to any OTA.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>2. Match Base Guest Count</h3>
+          <p>The base rate must match the <strong>base guest count</strong> configured for each room type.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>3. Guest Limit</h3>
+          <p>Maximum guests supported per room in the Channel Manager is <strong>16 guests</strong>.</p>
+        </div>
+
+      </section>
+
+      <!-- 🔷 STEP 3 -->
+      <section id="step3">
+        <h2>Step 3: Connect OTAs</h2>
+
+        <div class="step-block">
+          <h3>1. Connect Platforms</h3>
+          <p>Connect the following OTAs from the Channel Manager: <strong>Airbnb, Agoda, Booking.com, and MakeMyTrip</strong>.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>2. Map Rates Correctly</h3>
+          <p>Map rates using the <strong>base occupancy</strong> setting. Incorrect mapping will cause pricing errors across OTAs.</p>
+        </div>
+
+        <div class="step-block">
+          <h3>3. Add Booking Notifications</h3>
+          <p>Add the correct <strong>email address</strong> to receive booking notifications for each connected OTA.</p>
+        </div>
+
+      </section>
+
+      <!-- 🔷 HELPFUL LINKS -->
+      <section id="helpful">
+        <h2>💡 Need Help?</h2>
+        <div class="help-links">
+          <a href="#" class="help-card">☎️ Contact Homeyhuts Support</a>
+          <a href="/knowledgebase/reservation.html" class="help-card">📋 Back to Reservation Guides</a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- 🔷 FOOTER -->
+  <footer>
+    <p>Built for the <strong>Homeyhuts</strong> team &middot; Internal use only</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>
